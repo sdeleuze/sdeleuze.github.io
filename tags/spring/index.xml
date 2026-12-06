@@ -6,7 +6,16 @@
         <description>Recent content in Spring on seb.deleuze.fr</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>en</language>
-        <lastBuildDate>Thu, 18 Dec 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://seb.deleuze.fr/tags/spring/index.xml" rel="self" type="application/rss+xml" />
+        <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://seb.deleuze.fr/tags/spring/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+            <title>Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin</title>
+            <link>https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</link>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+            
+            <guid>https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</guid>
+            <description></description>
+        </item>
+        
         <item>
             <title>Next level Kotlin support in Spring Boot 4</title>
             <link>https://spring.io/blog/2025/12/18/next-level-kotlin-support-in-spring-boot-4</link>
